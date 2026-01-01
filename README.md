@@ -27,15 +27,10 @@ pip install -r requirements.txt
 
 ### 2. Setup API Key
 
-Create a `.env` file:
+Create a `.env` file in the project root:
 
 ```bash
-cp .env.example .env
-```
-
-Add your Gemini API key to `.env`:
-```
-GEMINI_API_KEY=your_actual_api_key_here
+echo "GEMINI_API_KEY=your_actual_api_key_here" > .env
 ```
 
 Get your API key from: https://aistudio.google.com/app/apikey
@@ -83,7 +78,6 @@ sqlmcp/
 ├── chinook.db         # SQLite database
 ├── requirements.txt   # Python dependencies
 ├── .env              # Your API key (create this)
-├── .env.example      # Template
 ├── .gitignore        # Git ignore rules
 └── README.md         # This file
 ```
